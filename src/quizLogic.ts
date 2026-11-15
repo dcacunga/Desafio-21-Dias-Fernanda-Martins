@@ -100,7 +100,7 @@ export const OFFER_CONFIG: OfferConfig = {
   expert: 'Fernanda Martins',
   title: 'Desafio de Pilates na Parede',
   durationDays: 21,
-  price: 6990,
+  price: 7990,
   oldPrice: 35000,
   currency: 'Kz',
   guaranteeDays: 30,

@@ -15,17 +15,17 @@ import {
 } from './quizLogic';
 
 test('formatMoney formats currency values with dots', () => {
-  assert.equal(formatMoney(6990), '6.990');
+  assert.equal(formatMoney(7990), '7.990');
   assert.equal(formatMoney(35000), '35.000');
   assert.equal(formatMoney(10900), '10.900');
   assert.equal(formatMoney(0), '0');
 });
 
 test('calculateDiscount calculates percent and savings accurately', () => {
-  const d = calculateDiscount(6990, 35000);
+  const d = calculateDiscount(7990, 35000);
   assert.equal(d.hasDisc, true);
-  assert.equal(d.pct, 80);
-  assert.equal(d.savings, 28010);
+  assert.equal(d.pct, 77);
+  assert.equal(d.savings, 27010);
 });
 
 test('buildCheckoutUrl preserves base URL and UTM tags', () => {
