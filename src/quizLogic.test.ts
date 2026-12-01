@@ -123,3 +123,17 @@ test('calculatePlanPoints returns 4 points based on daysPerWeek', () => {
   assert.equal(pts[2].label, '8');
   assert.equal(pts[3].label, '12');
 });
+
+test('OFFER_CONFIG uses updated VSL players', () => {
+  assert.equal(OFFER_CONFIG.vslHeroId, 'vid-6b0db939aceb3787d1af447b');
+  assert.equal(
+    OFFER_CONFIG.vslHeroScript,
+    'https://scripts.converteai.net/6572a49b-e4ee-40d8-8d3c-11f763b56605/players/6b0db939aceb3787d1af447b/v4/player.js'
+  );
+  assert.equal(OFFER_CONFIG.vslOfferId, 'vid-6b0db9ea6eed7b64699726ed');
+  assert.equal(
+    OFFER_CONFIG.vslOfferScript,
+    'https://scripts.converteai.net/6572a49b-e4ee-40d8-8d3c-11f763b56605/players/6b0db9ea6eed7b64699726ed/v4/player.js'
+  );
+});
+

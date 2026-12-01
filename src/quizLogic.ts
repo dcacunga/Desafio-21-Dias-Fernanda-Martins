@@ -105,10 +105,10 @@ export const OFFER_CONFIG: OfferConfig = {
   currency: 'Kz',
   guaranteeDays: 30,
   checkoutUrl: 'https://pay.clickpayon.com/522e8894-04ed-49ef-b70f-4d260e52b072',
-  vslHeroId: 'vid-6af3908ea46040eb1d0c3046',
-  vslHeroScript: 'https://scripts.converteai.net/0f437237-527a-4535-bdf5-d5d791480e65/players/6af3908ea46040eb1d0c3046/v4/player.js',
-  vslOfferId: 'vid-6af39118ca48af3c3652a518',
-  vslOfferScript: 'https://scripts.converteai.net/0f437237-527a-4535-bdf5-d5d791480e65/players/6af39118ca48af3c3652a518/v4/player.js',
+  vslHeroId: 'vid-6b0db939aceb3787d1af447b',
+  vslHeroScript: 'https://scripts.converteai.net/6572a49b-e4ee-40d8-8d3c-11f763b56605/players/6b0db939aceb3787d1af447b/v4/player.js',
+  vslOfferId: 'vid-6b0db9ea6eed7b64699726ed',
+  vslOfferScript: 'https://scripts.converteai.net/6572a49b-e4ee-40d8-8d3c-11f763b56605/players/6b0db9ea6eed7b64699726ed/v4/player.js',
 };
 
 export const OPTION_EMOJIS: Record<string, string> = {
